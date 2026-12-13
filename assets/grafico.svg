@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f6f0dc"/>
+<line x1="0" y1="40" x2="820" y2="40" stroke="#c9d4e4" stroke-width="1"/>
+<line x1="0" y1="68" x2="820" y2="68" stroke="#c9d4e4" stroke-width="1"/>
+<line x1="0" y1="96" x2="820" y2="96" stroke="#c9d4e4" stroke-width="1"/>
+<line x1="0" y1="124" x2="820" y2="124" stroke="#c9d4e4" stroke-width="1"/>
+<line x1="0" y1="152" x2="820" y2="152" stroke="#c9d4e4" stroke-width="1"/>
+<line x1="0" y1="180" x2="820" y2="180" stroke="#c9d4e4" stroke-width="1"/>
+<line x1="0" y1="208" x2="820" y2="208" stroke="#c9d4e4" stroke-width="1"/>
+<line x1="0" y1="236" x2="820" y2="236" stroke="#c9d4e4" stroke-width="1"/>
+<line x1="0" y1="264" x2="820" y2="264" stroke="#c9d4e4" stroke-width="1"/>
+<line x1="0" y1="292" x2="820" y2="292" stroke="#c9d4e4" stroke-width="1"/>
+<line x1="0" y1="320" x2="820" y2="320" stroke="#c9d4e4" stroke-width="1"/>
+<line x1="0" y1="348" x2="820" y2="348" stroke="#c9d4e4" stroke-width="1"/>
+<line x1="0" y1="376" x2="820" y2="376" stroke="#c9d4e4" stroke-width="1"/>
+<line x1="0" y1="404" x2="820" y2="404" stroke="#c9d4e4" stroke-width="1"/>
+<line x1="0" y1="432" x2="820" y2="432" stroke="#c9d4e4" stroke-width="1"/>
+<line x1="64" y1="0" x2="64" y2="460" stroke="#c46a5a" stroke-width="1.5"/>
+<text x="90" y="38" font-family="Georgia,serif" font-size="21" fill="#2e3a2a">Folga de generalização (Vapnik) x tamanho da amostra</text>
+<text x="90" y="58" font-family="Georgia,serif" font-size="13" font-style="italic" fill="#5a6b52">delta = 0,05 — caderno de campo, espécime nº 2</text>
+<line x1="90" y1="60" x2="90" y2="380" stroke="#2e3a2a" stroke-width="1.5"/>
+<line x1="90" y1="380" x2="760" y2="380" stroke="#2e3a2a" stroke-width="1.5"/>
+<line x1="90.0" y1="380" x2="90.0" y2="386" stroke="#2e3a2a"/>
+<text x="90.0" y="402" font-family="Georgia,serif" font-size="12" fill="#2e3a2a" text-anchor="middle">50</text>
+<line x1="177.7" y1="380" x2="177.7" y2="386" stroke="#2e3a2a"/>
+<text x="177.7" y="402" font-family="Georgia,serif" font-size="12" fill="#2e3a2a" text-anchor="middle">100</text>
+<line x1="468.8" y1="380" x2="468.8" y2="386" stroke="#2e3a2a"/>
+<text x="468.8" y="402" font-family="Georgia,serif" font-size="12" fill="#2e3a2a" text-anchor="middle">1000</text>
+<line x1="760.0" y1="380" x2="760.0" y2="386" stroke="#2e3a2a"/>
+<text x="760.0" y="402" font-family="Georgia,serif" font-size="12" fill="#2e3a2a" text-anchor="middle">10000</text>
+<line x1="90" y1="380.0" x2="760" y2="380.0" stroke="#ddd2ae" stroke-dasharray="3 4"/>
+<text x="82" y="384.0" font-family="Georgia,serif" font-size="12" fill="#2e3a2a" text-anchor="end">0.0</text>
+<line x1="90" y1="300.0" x2="760" y2="300.0" stroke="#ddd2ae" stroke-dasharray="3 4"/>
+<text x="82" y="304.0" font-family="Georgia,serif" font-size="12" fill="#2e3a2a" text-anchor="end">0.2</text>
+<line x1="90" y1="220.0" x2="760" y2="220.0" stroke="#ddd2ae" stroke-dasharray="3 4"/>
+<text x="82" y="224.0" font-family="Georgia,serif" font-size="12" fill="#2e3a2a" text-anchor="end">0.4</text>
+<line x1="90" y1="140.0" x2="760" y2="140.0" stroke="#ddd2ae" stroke-dasharray="3 4"/>
+<text x="82" y="144.0" font-family="Georgia,serif" font-size="12" fill="#2e3a2a" text-anchor="end">0.6</text>
+<line x1="90" y1="60.0" x2="760" y2="60.0" stroke="#ddd2ae" stroke-dasharray="3 4"/>
+<text x="82" y="64.0" font-family="Georgia,serif" font-size="12" fill="#2e3a2a" text-anchor="end">0.8</text>
+<text x="425" y="432" font-family="Georgia,serif" font-size="13" fill="#2e3a2a" text-anchor="middle">m (exemplos, escala log)</text>
+<polyline points="90.0,166.8 106.8,178.6 123.5,189.8 140.2,200.4 157.0,210.4 173.8,219.9 190.5,228.9 207.2,237.4 224.0,245.4 240.8,253.0 257.5,260.2 274.2,267.0 291.0,273.5 307.8,279.5 324.5,285.3 341.2,290.7 358.0,295.8 374.8,300.6 391.5,305.2 408.2,309.5 425.0,313.6 441.8,317.4 458.5,321.0 475.2,324.4 492.0,327.7 508.8,330.7 525.5,333.6 542.2,336.3 559.0,338.8 575.8,341.2 592.5,343.5 609.2,345.6 626.0,347.6 642.8,349.5 659.5,351.3 676.2,353.0 693.0,354.6 709.8,356.1 726.5,357.5 743.2,358.8 760.0,360.1 " fill="none" stroke="#3f6b35" stroke-width="2.5"/>
+<circle cx="468.8" cy="323.2" r="4" fill="#3f6b35"/>
+<text x="478.8" y="317.2" font-family="Georgia,serif" font-size="13" fill="#3f6b35">d=2: 0.142</text>
+<polyline points="90.0,119.2 106.8,132.9 123.5,145.9 140.2,158.3 157.0,170.1 173.8,181.4 190.5,192.1 207.2,202.2 224.0,211.8 240.8,221.0 257.5,229.7 274.2,237.9 291.0,245.7 307.8,253.1 324.5,260.1 341.2,266.8 358.0,273.1 374.8,279.1 391.5,284.7 408.2,290.0 425.0,295.1 441.8,299.9 458.5,304.4 475.2,308.7 492.0,312.7 508.8,316.5 525.5,320.2 542.2,323.6 559.0,326.8 575.8,329.8 592.5,332.7 609.2,335.4 626.0,338.0 642.8,340.4 659.5,342.7 676.2,344.9 693.0,346.9 709.8,348.8 726.5,350.6 743.2,352.3 760.0,353.9 " fill="none" stroke="#a4552f" stroke-width="2.5"/>
+<circle cx="468.8" cy="307.1" r="4" fill="#a4552f"/>
+<text x="478.8" y="301.1" font-family="Georgia,serif" font-size="13" fill="#a4552f">d=4: 0.182</text>
+<polyline points="90.0,60.0 106.8,60.0 123.5,66.4 140.2,81.7 157.0,96.4 173.8,110.5 190.5,124.0 207.2,136.9 224.0,149.3 240.8,161.1 257.5,172.4 274.2,183.2 291.0,193.4 307.8,203.2 324.5,212.6 341.2,221.5 358.0,229.9 374.8,238.0 391.5,245.6 408.2,252.9 425.0,259.8 441.8,266.3 458.5,272.5 475.2,278.4 492.0,284.0 508.8,289.3 525.5,294.3 542.2,299.1 559.0,303.6 575.8,307.8 592.5,311.9 609.2,315.7 626.0,319.3 642.8,322.7 659.5,326.0 676.2,329.0 693.0,331.9 709.8,334.6 726.5,337.2 743.2,339.7 760.0,342.0 " fill="none" stroke="#33526e" stroke-width="2.5"/>
+<circle cx="468.8" cy="276.2" r="4" fill="#33526e"/>
+<text x="478.8" y="270.2" font-family="Georgia,serif" font-size="13" fill="#33526e">d=10: 0.260</text>
+<text x="90" y="452" font-family="Georgia,serif" font-size="12" font-style="italic" fill="#5a6b52">ARA 389 — a folga cai como sqrt(d/m): mais dados, menos surpresa.</text>
+</svg>
