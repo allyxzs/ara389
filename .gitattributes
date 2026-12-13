@@ -1,0 +1,2 @@
+*.sce linguist-detectable=true linguist-language=Scilab
+*.sci linguist-detectable=true linguist-language=Scilab
