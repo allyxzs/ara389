@@ -1,0 +1,47 @@
+#!/bin/sh
+# ARA 389 — Aprendizagem estatística em Scilab.
+# Localiza o Scilab: $SCILAB_BIN, ~/scilab-ara389 (extração local dos
+# .deb do Ubuntu ou tarball oficial), ./scilab e o PATH.
+# Os argumentos vão na variável ARA389_ARGS (separados por "|"), porque
+# o modo console do Scilab (-nwni) não expõe argv de forma portável.
+set -eu
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+if [ -n "${SCILAB_BIN:-}" ]; then
+    SCILAB=$SCILAB_BIN
+elif [ -n "${HOME:-}" ] && [ -x "$HOME/scilab-ara389/root/usr/bin/scilab-cli-bin" ]; then
+    # Extração local dos .deb: chama o binário direto (o script
+    # scilab-cli do pacote aponta para /usr/share/scilab fixo).
+    SCILAB=$HOME/scilab-ara389/root/usr/bin/scilab-cli-bin
+    SCI=$HOME/scilab-ara389/root/usr/share/scilab
+    export SCI
+elif [ -n "${HOME:-}" ] && [ -x "$HOME/scilab-ara389/bin/scilab-cli" ]; then
+    SCILAB=$HOME/scilab-ara389/bin/scilab-cli
+elif [ -x /home/hatch/scilab-ara389/root/usr/bin/scilab-cli-bin ]; then
+    SCILAB=/home/hatch/scilab-ara389/root/usr/bin/scilab-cli-bin
+    SCI=/home/hatch/scilab-ara389/root/usr/share/scilab
+    export SCI
+elif [ -x "$DIR/scilab/bin/scilab-cli" ]; then
+    SCILAB=$DIR/scilab/bin/scilab-cli
+elif command -v scilab-cli >/dev/null 2>&1; then
+    SCILAB=scilab-cli
+else
+    SCILAB=scilab
+fi
+# Bibliotecas da extração local dos .deb, quando existirem.
+for base in "${HOME:-/nonexistent}/scilab-ara389/root" \
+            /home/hatch/scilab-ara389/root; do
+    if [ -d "$base/usr/lib/x86_64-linux-gnu/scilab" ]; then
+        LD_LIBRARY_PATH="$base/usr/lib/x86_64-linux-gnu/scilab:$base/usr/lib/x86_64-linux-gnu:$base/usr/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+        export LD_LIBRARY_PATH
+        break
+    fi
+done
+if [ -z "${HOME:-}" ]; then
+    HOME=/tmp/ara389-home
+    export HOME
+    mkdir -p "$HOME"
+fi
+ARA389_ARGS=$(printf '%s|' "$@")
+export ARA389_ARGS
+exec "$SCILAB" -nwni -nb -nouserstartup -noatomsautoload \
+    -f "$DIR/src/ara389.sce" < /dev/null
