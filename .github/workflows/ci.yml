@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar Scilab
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends scilab-cli
+          scilab-cli -nwni -nb -e 'mprintf("Scilab ok\n"); exit(0)'
+      - name: Testes
+        run: |
+          chmod +x bin/ara389
+          ./bin/ara389 --version
+          sh tests/testes.sh
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara389 grafico > assets/grafico.svg
+          git diff --exit-code assets/grafico.svg
